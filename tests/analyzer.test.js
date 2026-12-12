@@ -23,4 +23,13 @@ describe("Bank Auth Audit Analyzer", () => {
     const csv = toCsv([{ type: "OFF_HOURS_ACTIVITY", severity: "medium", timestamp: "2026-12-13T23:30:00Z", userId: "u-2", ip: "10.0.0.8", reason: "Outside hours" }]);
     expect(csv).toContain("OFF_HOURS_ACTIVITY");
   });
+
+  it("produces zero alerts for normal in-hours logins without failures", () => {
+    const normal = analyzeAuthLogs([
+      { timestamp: "2026-12-13T09:15:00Z", userId: "u-3", ip: "10.0.0.12", status: "success" },
+      { timestamp: "2026-12-13T14:20:00Z", userId: "u-4", ip: "10.0.0.15", status: "success" }
+    ]);
+    expect(normal.totalAlerts).toBe(0);
+    expect(normal.alerts).toHaveLength(0);
+  });
 });
