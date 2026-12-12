@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-12-13T09:10:00Z",
+    "userId": "usr-01",
+    "ip": "10.10.1.15",
+    "event": "login",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-12-13T10:01:00Z",
+    "userId": "usr-02",
+    "ip": "192.168.50.88",
+    "event": "login",
+    "status": "failure"
+  },
+  {
+    "timestamp": "2026-12-13T10:02:10Z",
+    "userId": "usr-02",
+    "ip": "192.168.50.88",
+    "event": "login",
+    "status": "failure"
+  },
+  {
+    "timestamp": "2026-12-13T10:03:20Z",
+    "userId": "usr-02",
+    "ip": "192.168.50.88",
+    "event": "login",
+    "status": "failure"
+  },
+  {
+    "timestamp": "2026-12-13T10:04:00Z",
+    "userId": "usr-02",
+    "ip": "192.168.50.88",
+    "event": "login",
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-12-13T23:45:00Z",
+    "userId": "usr-03",
+    "ip": "10.10.2.40",
+    "event": "admin_access",
+    "status": "success"
+  }
+]
